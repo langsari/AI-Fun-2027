@@ -1,5 +1,5 @@
 
-Problem Set 3: Environment Setup — Installing & Configuring KNIME and the Anaconda Ecosystem
+Problem Set 1: Environment Setup — Installing & Configuring KNIME and the Anaconda Ecosystem
 Objective: Set up a reproducible, industry-standard workspace for Machine Learning by installing both a code-based Python environment (Anaconda) and a low-code visual workflow platform (KNIME), and connecting them together.
 
 Instructions: Complete all four parts below. Compile all required screenshots, command outputs, and written answers into a single PDF report, and attach the required configuration/workflow files.
