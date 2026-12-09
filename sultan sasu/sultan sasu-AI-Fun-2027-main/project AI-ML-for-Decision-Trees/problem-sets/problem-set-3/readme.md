@@ -99,4 +99,4 @@ The most likely cause is that the KNIME Python Script node is using a different 
 1. Check the Conda path in Preferences > KNIME > Conda.
 2. Select aiml_env in the Python preferences, or add a Conda Environment Propagation node before the Python Script node.
 3. Confirm scikit-learn is installed in that environment with "conda list scikit-learn".
-4. Re-run the node.
+4. Re-run the node  .
