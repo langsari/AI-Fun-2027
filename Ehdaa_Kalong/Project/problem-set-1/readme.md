@@ -1,4 +1,8 @@
 Decision Trees in Machine Learning
+
+Student Name: Ehdaa Kalong 
+Student ID:682431009
+
 1. Introduction
 Machine Learning is a branch of Artificial Intelligence (AI) that enables computers to learn patterns from data and make predictions or decisions without being explicitly programmed for every situation.
 
