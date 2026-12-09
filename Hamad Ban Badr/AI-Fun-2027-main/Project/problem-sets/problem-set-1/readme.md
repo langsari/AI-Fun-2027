@@ -1,30 +1,192 @@
-Introduction to Machine Learning
-1. What is Machine Learning?
-Machine Learning is a part of Artificial Intelligence. It helps computers learn from data and make decisions or predictions.
+# Problem Set 1: Design an Artificial Intelligence and Machine Learning Class Syllabus
 
-For example, Instagram can suggest Reels based on the videos we watch and like.
+## 1. Course Overview
 
-2. How Does It Work?
-Machine Learning works by using data.
+**Course Title:** Artificial Intelligence and Machine Learning
 
-First, we give the computer some data. Then, the computer learns from this data and finds patterns. After that, it can use what it learned to make predictions.
+**Duration:** 16 Weeks
 
-3. Types of Machine Learning
-There are three main types of Machine Learning:
+**Learning Approach:** Self-Learning and Hands-on Practical Projects
 
-Supervised Learning: The computer learns from data with answers.
-Unsupervised Learning: The computer finds patterns in data without answers.
-Reinforcement Learning: The computer learns by trying and getting rewards or penalties.
-4. Applications of Machine Learning
-Machine Learning is used in many things, such as:
+**Course Description:**
 
-YouTube video recommendations
-Photo organization
-Weather prediction
-Online shopping recommendations
-Keyboard word suggestions
-5. What I Learned
-From this topic, I learned that Machine Learning helps computers learn from data. I also learned that it has different types and is used in many applications in our daily life.
+This course is designed to help students learn the basics of Artificial Intelligence (AI) and Machine Learning (ML) through self-study and practical activities. Students will gradually develop their knowledge and skills by completing weekly projects.
 
-6. AI Tool Used
-I used ChatGPT to help me understand this topic and learn more about Machine Learning.
+The course follows the Input → Process → Output (IPO) engineering lifecycle. Each module uses input data, processes it through different AI and ML techniques, and produces an output that can be evaluated.
+
+## 2. Course Objectives
+
+By the end of this course, students will be able to:
+
+1. Understand the basic concepts of AI and Machine Learning.
+2. Work with Python for AI and ML applications.
+3. Collect, prepare, and analyze datasets.
+4. Build and train basic machine learning models.
+5. Evaluate model performance.
+6. Develop a practical AI project independently.
+
+## 3. Sixteen-Week Progressive Learning Modules
+
+### Phase 1: Introduction and Foundations
+
+**Week 1: Introduction to Artificial Intelligence**
+
+- **Input:** Basic information about AI and examples of AI applications.
+- **Process:** Study AI concepts, types, applications, and real-world uses.
+- **Output:** A short report explaining AI and its applications.
+- **Performance:** Understanding basic AI concepts.
+
+**Week 2: Introduction to Machine Learning**
+
+- **Input:** Sample datasets and information about Machine Learning.
+- **Process:** Learn the differences between supervised, unsupervised, and reinforcement learning.
+- **Output:** A comparison table of the three Machine Learning types.
+- **Performance:** Ability to identify different ML approaches.
+
+**Week 3: Python Programming for AI**
+
+- **Input:** Python programming exercises and sample data.
+- **Process:** Practice variables, conditions, loops, functions, and basic programming.
+- **Output:** A simple Python program that processes data.
+- **Performance:** Ability to write and execute Python code.
+
+**Week 4: Working with Data**
+
+- **Input:** A sample dataset in CSV format.
+- **Process:** Use Python libraries such as Pandas and NumPy to read and explore data.
+- **Output:** A dataset summary showing columns, rows, and basic statistics.
+- **Performance:** Ability to load and understand datasets.
+
+### Phase 2: Data Preparation and Analysis
+
+**Week 5: Data Cleaning and Preparation**
+
+- **Input:** A dataset containing missing values and incorrect data.
+- **Process:** Clean the dataset, handle missing values, and remove duplicates.
+- **Output:** A clean and organized dataset.
+- **Performance:** Ability to prepare data for Machine Learning.
+
+**Week 6: Data Visualization**
+
+- **Input:** A cleaned dataset.
+- **Process:** Use Matplotlib and Seaborn to create charts and graphs.
+- **Output:** Data visualizations showing patterns and relationships.
+- **Performance:** Ability to understand and explain data through visualization.
+
+**Week 7: Understanding Machine Learning Algorithms**
+
+- **Input:** Prepared datasets and basic ML algorithm examples.
+- **Process:** Study algorithms such as Linear Regression, Decision Trees, and K-Nearest Neighbors (KNN).
+- **Output:** A comparison of different ML algorithms.
+- **Performance:** Ability to select an appropriate algorithm for a problem.
+
+**Week 8: First Machine Learning Model**
+
+- **Input:** A prepared dataset with features and target values.
+- **Process:** Split the dataset into training and testing data, then train a simple ML model.
+- **Output:** A trained Machine Learning model.
+- **Performance:** Ability to build and train a basic ML model.
+
+### Phase 3: Model Development and Evaluation
+
+**Week 9: Classification Models**
+
+- **Input:** A labeled dataset containing different categories.
+- **Process:** Train a classification model to predict categories.
+- **Output:** A model that classifies new data.
+- **Performance:** Ability to perform basic classification tasks.
+
+**Week 10: Regression Models**
+
+- **Input:** A dataset containing numerical values.
+- **Process:** Build a regression model to predict numerical outcomes.
+- **Output:** A model that predicts numerical values.
+- **Performance:** Ability to solve basic prediction problems.
+
+**Week 11: Model Evaluation**
+
+- **Input:** Predictions generated by trained models and actual test values.
+- **Process:** Evaluate model performance using accuracy, precision, recall, and mean squared error where appropriate.
+- **Output:** A model evaluation report.
+- **Performance:** Ability to measure and explain model performance.
+
+**Week 12: Improving Machine Learning Models**
+
+- **Input:** An existing trained model and its evaluation results.
+- **Process:** Adjust model parameters, test different settings, and compare results.
+- **Output:** An improved model with better performance.
+- **Performance:** Ability to improve model results through experimentation.
+
+### Phase 4: Practical AI Project
+
+**Week 13: Introduction to Neural Networks**
+
+- **Input:** Sample data and basic neural network examples.
+- **Process:** Learn the basic structure of neural networks and build a simple model.
+- **Output:** A basic neural network model.
+- **Performance:** Understanding how neural networks learn from data.
+
+**Week 14: Introduction to Deep Learning**
+
+- **Input:** An image dataset or another suitable dataset.
+- **Process:** Explore deep learning concepts and train a simple deep learning model.
+- **Output:** A basic deep learning model.
+- **Performance:** Ability to understand and experiment with deep learning.
+
+**Week 15: Final Project Development**
+
+- **Input:** A real-world problem and a suitable dataset.
+- **Process:** Apply the IPO lifecycle to develop an AI or ML solution, including data preparation, model training, and evaluation.
+- **Output:** A working AI or ML project.
+- **Performance:** Ability to apply the knowledge learned throughout the course.
+
+**Week 16: Final Project Presentation and Evaluation**
+
+- **Input:** The completed AI project, dataset, and evaluation results.
+- **Process:** Test the project, explain the IPO lifecycle, and present the results.
+- **Output:** A final project demonstration and technical report.
+- **Performance:** Ability to explain, demonstrate, and evaluate an AI solution.
+
+## 4. Teaching and Learning Methods
+
+The course uses the following learning methods:
+
+1. **Self-Learning:** Students study online tutorials, documentation, and learning materials.
+2. **Hands-on Practice:** Students complete practical programming exercises every week.
+3. **Project-Based Learning:** Students gradually build projects using the knowledge gained.
+4. **Experimentation:** Students test different algorithms and compare their results.
+5. **Performance Evaluation:** Each module includes an output that demonstrates what students have learned.
+
+## 5. Suggested Tools and Technologies
+
+| Tool | Purpose |
+|---|---|
+| Python | Programming language |
+| Google Colab | Writing and running Python code |
+| Jupyter Notebook | Practical experiments |
+| Pandas | Data manipulation |
+| NumPy | Numerical calculations |
+| Matplotlib | Data visualization |
+| Scikit-learn | Machine Learning |
+| TensorFlow | Deep Learning |
+
+## 6. Assessment and Performance Evaluation
+
+Students will be evaluated based on their practical work and final project.
+
+| Assessment | Weight |
+|---|---:|
+| Weekly practical assignments | 30% |
+| Data preparation and analysis | 15% |
+| Machine Learning model development | 20% |
+| Final project | 25% |
+| Final presentation | 10% |
+| **Total** | **100%** |
+
+## 7. Conclusion
+
+This 16-week syllabus provides a progressive learning path for students who want to study Artificial Intelligence and Machine Learning independently through practical activities.
+
+By following the Input → Process → Output (IPO) lifecycle in every module, students can understand how data is collected, processed, and transformed into useful results.
+
+At the end of the course, students will have practical programming experience, knowledge of Machine Learning algorithms, and a completed AI project that demonstrates their learning and technical skills.
