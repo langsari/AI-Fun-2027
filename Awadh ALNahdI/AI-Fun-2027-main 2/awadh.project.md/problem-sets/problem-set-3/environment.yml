@@ -1,0 +1,11 @@
+name: aiml_env
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - matplotlib
+  - jupyterlab
+  - scikit-learn
+  - numpy
+  - pandas[version='<3']
+prefix: C:\Users\moham\anaconda3\envs\aiml_env
