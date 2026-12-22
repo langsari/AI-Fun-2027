@@ -1,4 +1,4 @@
-Problem Set 2: Foundations, Capabilities, and Limits of AI & Machine Learning
+Problem Set 2: Foundations, Capabilities, and Limits of AI & Machine Learning:
 
 Student Name: Sultan Sasu
 Student ID: 681431004
