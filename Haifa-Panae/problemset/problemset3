@@ -1,0 +1,43 @@
+# Problem Set 3: Machine Learning
+
+## Topic: Can We Predict Students' Online Learning Performance Using Machine Learning?
+
+### 1. Problem Description
+
+Nowadays, many students use online learning platforms to study. Students have different learning behaviors, such as the time they spend studying online, the number of lessons they complete, and their participation in online activities.
+
+Some students perform well in online learning, while others have difficulties understanding lessons or completing their studies.
+
+I am interested in finding out what factors affect students' online learning performance and whether Machine Learning can help predict their learning results.
+
+### 2. Research Question
+
+Can we predict students' online learning performance using Machine Learning based on their study time, online learning activities, lesson completion, and quiz results?
+
+### 3. Objectives
+
+- To understand what factors affect students' online learning performance.
+- To explore how Machine Learning can analyze online learning data.
+- To predict students' learning performance based on their online learning activities.
+- To understand how Machine Learning can help improve online education.
+
+### 4. Data We Need
+
+To explore this problem, we need some information about students, such as:
+
+1. Study Time – How much time students spend studying online.
+2. Login Frequency – How often students log in to the online learning platform.
+3. Lesson Completion – How many lessons students complete.
+4. Quiz Scores – Students' results from online quizzes.
+5. Assignment Submission – Whether students submit their assignments on time.
+6. Learning Activities – Students' participation in online discussions and activities.
+
+### 5. How Can Machine Learning Help?
+
+Machine Learning can learn from previous student data and identify patterns between online learning activities and academic performance.
+
+For example, we can use information about study time, login frequency, lesson completion, and quiz scores to predict students' possible learning performance.
+
+This could help students understand their learning habits and help teachers identify students who may need additional support.
+
+Machine Learning can also help educational institutions improve their online learning systems and provide better learning experiences for students.
