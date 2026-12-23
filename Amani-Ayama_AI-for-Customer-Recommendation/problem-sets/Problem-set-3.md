@@ -6,7 +6,7 @@ Student ID:682431005
 Course: Artificial Intelligence Fundamentals
 
 Date: 8/12
-
+v
 Part 1: Setting Up Anaconda
 1. Check Anaconda Version
 I opened Anaconda Prompt and ran this command to check if Anaconda was installed:
